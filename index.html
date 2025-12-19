@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admission Offer – Vanguard University School of Medicine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Confetti Library -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 60px auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #004aad;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #1a1a1a;
+      margin-top: 0;
+    }
+
+    p {
+      color: #333333;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 14px;
+      color: #555555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>🎉 Congratulations!</h1>
+    <h2>Akinwunmi Memunat Oyindamola</h2>
+
+    <p>
+      We are pleased to inform you that you have been selected for admission to the
+      <strong>Doctor of Medicine (MD) Program</strong> at
+      <strong>Vanguard University School of Medicine</strong>
+      for the upcoming academic term.
+    </p>
+
+    <p>
+      Your application has been carefully reviewed by our Admissions Committee,
+      and we are confident that your academic potential, dedication, and passion
+      for medicine align well with the values of our institution.
+    </p>
+
+    <p>
+      Welcome to the Vanguard community. We look forward to supporting you on
+      your academic journey.
+    </p>
+
+    <div class="footer">
+      <p>
+        Warm regards,<br>
+        <strong>Office of Admissions</strong><br>
+        Vanguard University School of Medicine<br>
+        Admissions@vusom.org
+      </p>
+    </div>
+  </div>
+
+  <!-- Confetti Script -->
+  <script>
+    window.onload = function () {
+      var duration = 4000;
+      var end = Date.now() + duration;
+
+      (function frame() {
+        confetti({
+          particleCount: 10,
+          spread: 100,
+          startVelocity: 35,
+          origin: { y: 0 }
+        });
+
+        if (Date.now() < end) {
+          requestAnimationFrame(frame);
+        }
+      })();
+    };
+  </script>
+
+</body>
+</html>
